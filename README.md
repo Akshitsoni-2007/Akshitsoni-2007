@@ -30,7 +30,6 @@ I'm Akshit, a second-year **B.Tech CSE (AI & Data Science)** student. I build ap
 <img src="./assets/skill-express.svg" height="32" alt="Express">
 <img src="./assets/skill-socketdotio.svg" height="32" alt="Socket.IO">
 <img src="./assets/skill-mongodb.svg" height="32" alt="MongoDB">
-<img src="./assets/skill-mongoose.svg" height="32" alt="Mongoose">
 
 **Data science · learning**<br>
 <img src="./assets/skill-numpy.svg" height="32" alt="NumPy">
@@ -40,7 +39,6 @@ I'm Akshit, a second-year **B.Tech CSE (AI & Data Science)** student. I build ap
 **Tools**<br>
 <img src="./assets/skill-git.svg" height="32" alt="Git">
 <img src="./assets/skill-github.svg" height="32" alt="GitHub">
-<img src="./assets/skill-vite.svg" height="32" alt="Vite">
 <img src="./assets/skill-editor.svg" height="32" alt="VS Code">
 
 **Core skills**<br>
@@ -82,7 +80,9 @@ I’m working toward AI engineering by studying Python, probability and statisti
 
 ## Connect with me
 
-I’m open to **internships and collaborations**. If you’re building a backend service or experimenting with AI, I’d love to hear about it.
+I'm a student who enjoys building projects, exploring new ideas, and learning alongside others.
+
+I'm open to **full-stack and AI projects, collaborations, hackathons, and internships**. If you have something interesting in mind, let's build it together!
 
 [Message me on LinkedIn →](https://www.linkedin.com/in/akshit-soni-433622367/)
 
